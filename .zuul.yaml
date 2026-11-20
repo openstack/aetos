@@ -23,6 +23,9 @@
             irrelevant-files: *irrelevant_files
         - telemetry-dsvm-integration-aetos:
             irrelevant-files: *irrelevant_files
+        - telemetry-dsvm-integration-tracing:
+            voting: false
+            irrelevant-files: *irrelevant_files
         - telemetry-dsvm-integration-aetos-ipv6-only:
             irrelevant-files: *irrelevant_files
     gate:
